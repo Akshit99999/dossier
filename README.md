@@ -1,6 +1,6 @@
 # Dossier
 
-Dossier is a live-source research and fact-checking agent. It breaks questions into checkable claims, searches the web, weighs evidence, and returns a cited report or structured JSON. The original private source prompt is intentionally not included in this public repository.
+Dossier is a live-source research and fact-checking agent. It breaks questions into checkable claims, searches the web, weighs evidence, and returns a cited report or structured JSON. The original source prompt is intentionally not included in this public repository.
 
 ## Stack
 
