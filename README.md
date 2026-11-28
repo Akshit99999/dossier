@@ -16,7 +16,8 @@ The API key stays on the FastAPI server. The browser only calls the Next.js `/ap
 
 ## Run locally
 
-Prerequisites: Python 3.9+ and Node.js 20.9+.
+Prerequisites: Python 3.9+ and Node.js 20.9+
+
 
 ### 1. Start the API
 
